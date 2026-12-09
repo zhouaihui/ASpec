@@ -1,0 +1,10 @@
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5b403e9f138fb2921a953a71b99697c6be07ed45",
+  "prompts": {},
+  "trace_turns": {
+    "t_5c00988378b5ea": 14
+  }
+}
