@@ -1,0 +1,29 @@
+aspec/training/domino_trainer.py
+  s_58c3e616b25a41::t_9fc0b5b94d862f 51-52,63,91,114,118,128-129,142
+aspec/training/checkpoint.py
+  s_58c3e616b25a41::t_9fc0b5b94d862f 137,287,289
+docs/user-guide/domino.md
+  s_58c3e616b25a41::t_9fc0b5b94d862f 242-247
+tests/cpu/test_domino_integration.py
+  s_58c3e616b25a41::t_9fc0b5b94d862f 228-232,236,239,251-254,256,258,260,431,443,446-448
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "12a2105b88d1d847f380743e73431be23b0c0051",
+  "prompts": {},
+  "sessions": {
+    "s_58c3e616b25a41": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ed47-8fab-7a32-9a14-b82486f05fcf",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "zhouaihui <albert.zah@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_9fc0b5b94d862f": 18,
+    "t_dd0875fa6351b3": 18
+  }
+}
