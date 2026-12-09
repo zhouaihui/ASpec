@@ -1,0 +1,48 @@
+aspec/config/train_config.py
+  s_58c3e616b25a41::t_893ec2d2a3f008 275
+aspec/training/checkpoint.py
+  s_58c3e616b25a41::t_893ec2d2a3f008 103,225-230
+aspec/planning.py
+  s_58c3e616b25a41::t_893ec2d2a3f008 288-292,1703
+aspec/training/megatron_trainer.py
+  s_58c3e616b25a41::t_893ec2d2a3f008 128,135-137
+tools/validation/torch_tp_dspark.py
+  s_58c3e616b25a41::t_d1294295b51696 169,174-176
+docs/user-guide/evaluation.md
+  s_58c3e616b25a41::t_d1294295b51696 27-28
+  s_58c3e616b25a41::t_f7db4e67640ee0 29-35
+aspec/training/dflash_trainer.py
+  s_58c3e616b25a41::t_893ec2d2a3f008 516-530,646-647,825
+aspec/training/dspark_trainer.py
+  s_58c3e616b25a41::t_893ec2d2a3f008 30-32,73-94
+  s_58c3e616b25a41::t_04a78bc7187ec4 95
+tests/cpu/test_planning.py
+  s_58c3e616b25a41::t_e0739b7c260be7 61-64
+  s_58c3e616b25a41::t_f7db4e67640ee0 60,65-80
+tests/test_dspark_loss_alignment.py
+  s_58c3e616b25a41::t_9425d61397c323 276-292
+  s_58c3e616b25a41::t_f7db4e67640ee0 243-275
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0d9ee74593b596f57e6e7bb6f890413e6f45969a",
+  "prompts": {},
+  "sessions": {
+    "s_58c3e616b25a41": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ed47-8fab-7a32-9a14-b82486f05fcf",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    }
+  },
+  "trace_turns": {
+    "t_893ec2d2a3f008": 3,
+    "t_9425d61397c323": 3,
+    "t_d1294295b51696": 3,
+    "t_e0739b7c260be7": 8,
+    "t_f7db4e67640ee0": 3
+  }
+}
