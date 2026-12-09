@@ -1,0 +1,32 @@
+tools/validation/megatron_torch_alignment.py
+  s_58c3e616b25a41::t_32343c918c9cc4 253
+tests/cpu/test_planning.py
+  s_58c3e616b25a41::t_32343c918c9cc4 26,70-71,74-75,77-81
+aspec/planning.py
+  s_58c3e616b25a41::t_32343c918c9cc4 1698
+docs/user-guide/evaluation.md
+  s_58c3e616b25a41::t_32343c918c9cc4 27-33
+aspec/training/checkpoint.py
+  s_58c3e616b25a41::t_32343c918c9cc4 103,225,228-229
+tests/test_dspark_loss_alignment.py
+  s_58c3e616b25a41::t_32343c918c9cc4 253-263
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ea300cf6a6f38ac88beeac648306a039e5c492cb",
+  "prompts": {},
+  "sessions": {
+    "s_58c3e616b25a41": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ed47-8fab-7a32-9a14-b82486f05fcf",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "zhouaihui <albert.zah@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_32343c918c9cc4": 11
+  }
+}
