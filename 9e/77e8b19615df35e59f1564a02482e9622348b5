@@ -1,0 +1,22 @@
+tests/cpu/test_planning.py
+  s_58c3e616b25a41::t_8404dee29975be 75
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9e77e8b19615df35e59f1564a02482e9622348b5",
+  "prompts": {},
+  "sessions": {
+    "s_58c3e616b25a41": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ed47-8fab-7a32-9a14-b82486f05fcf",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "zhouaihui <albert.zah@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_8404dee29975be": 13
+  }
+}
