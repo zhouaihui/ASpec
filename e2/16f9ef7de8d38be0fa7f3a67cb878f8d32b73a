@@ -1,0 +1,40 @@
+docs/user-guide/training.md
+  s_400fcee5a3fdc0::t_6b483e05a3f52d 33-37
+tests/test_checkpoint_work_state.py
+  s_400fcee5a3fdc0::t_515cbac3859014 442-469
+tests/test_sample_anchor_budget.py
+  s_400fcee5a3fdc0::t_515cbac3859014 152-154,156,158
+tools/validation/dspark_cp1_probe.py
+  s_400fcee5a3fdc0::t_3cbf87aaeac9f3 237
+  s_400fcee5a3fdc0::t_6b483e05a3f52d 19,108-118,123-128,143-144,146-150,159-160
+tools/validation/dspark_trajectory_probe.py
+  s_400fcee5a3fdc0::t_6b483e05a3f52d 29,132-137,153,159-162,166-169
+tests/test_dspark_l1_sampling.py
+  s_400fcee5a3fdc0::t_515cbac3859014 226,228-233,236
+tests/test_dspark_cp1_probe.py
+  s_400fcee5a3fdc0::t_3cbf87aaeac9f3 21-26,77-78,93-94
+  s_400fcee5a3fdc0::t_515cbac3859014 16,27,59-76,79-92,95-99
+aspec/training/checkpoint.py
+  s_400fcee5a3fdc0::t_6b483e05a3f52d 102,225-229
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e216f9ef7de8d38be0fa7f3a67cb878f8d32b73a",
+  "prompts": {},
+  "sessions": {
+    "s_400fcee5a3fdc0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25df3-697d-7973-abd4-4dca999e50f4",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "zhouaihui <albert.zah@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_3cbf87aaeac9f3": 2,
+    "t_515cbac3859014": 2,
+    "t_6b483e05a3f52d": 2
+  }
+}
