@@ -13,6 +13,7 @@ tests/test_native_mtp_thd.py
   s_6e0d4639ffb2d8::t_8bc43803a49bd8 108,114
   s_6e0d4639ffb2d8::t_6c86068d97b389 41-42,44-48,50-65
   s_6e0d4639ffb2d8::t_3f55fa517c1a8d 93-94,99
+  s_6e0d4639ffb2d8::t_abe757cb39a952 43,49
 aspec/commands/convert_to_hf.py
   s_6e0d4639ffb2d8::t_8bc43803a49bd8 232-233
 tests/test_native_mtp.py
@@ -22,14 +23,26 @@ tests/test_native_mtp.py
   s_6e0d4639ffb2d8::t_de2fb60128d80e 323,328-329,331-339
   s_6e0d4639ffb2d8::t_61cc42f6cc93c8 330
   s_6e0d4639ffb2d8::t_f27145fa1e71d2 313-322
+  s_6e0d4639ffb2d8::t_abe757cb39a952 348
 aspec/planning.py
   s_6e0d4639ffb2d8::t_8bc43803a49bd8 322-323,1616
 aspec/models/draft/mtp.py
   s_6e0d4639ffb2d8::t_ecc4b3942b7d7d 286,290,294-298
   s_6e0d4639ffb2d8::t_de2fb60128d80e 287-288,323-324
   s_6e0d4639ffb2d8::t_8bc43803a49bd8 102,134-135,138-139,181,183-186,189,254,264-269,299,315-316
+  s_6e0d4639ffb2d8::t_abe757cb39a952 136-137,187-188,190-194,206-209,218,237,255-256
 aspec/config/qwen3_5_9b_mtp_3layer_draft_config.json
   s_6e0d4639ffb2d8::t_8bc43803a49bd8 1-82
+aspec/training/trainer.py
+  s_6e0d4639ffb2d8::t_abe757cb39a952 138,145-150
+docs/support.md
+  s_6e0d4639ffb2d8::t_abe757cb39a952 22
+tests/cpu/test_native_mtp_dense.py
+  s_6e0d4639ffb2d8::t_825198a5b83e79 1-25
+tests/cpu/test_native_mtp_moe.py
+  s_6e0d4639ffb2d8::t_825198a5b83e79 125-129
+aspec/training/mtp_trainer.py
+  s_6e0d4639ffb2d8::t_abe757cb39a952 35-36
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -45,5 +58,10 @@ aspec/config/qwen3_5_9b_mtp_3layer_draft_config.json
       },
       "human_author": "zhouaihui <albert.zah@antgroup.com>"
     }
+  },
+  "trace_turns": {
+    "t_825198a5b83e79": 10,
+    "t_abe757cb39a952": 10,
+    "t_b8b5f8eff82b57": 10
   }
 }
