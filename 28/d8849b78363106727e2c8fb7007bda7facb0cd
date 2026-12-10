@@ -1,0 +1,49 @@
+aspec/models/mtp.py
+  s_6e0d4639ffb2d8::t_8bc43803a49bd8 36-37,42-47,65,106
+docs/user-guide/evaluation.md
+  s_6e0d4639ffb2d8::t_f7ad609672055d 58
+docs/user-guide/algorithms.md
+  s_6e0d4639ffb2d8::t_3f55fa517c1a8d 196-213,216-221,225
+  s_6e0d4639ffb2d8::t_1ce0a21613a87d 214-215,222-224
+aspec/models/dmtp.py
+  s_6e0d4639ffb2d8::t_8bc43803a49bd8 128,135
+aspec/training/checkpoint.py
+  s_6e0d4639ffb2d8::t_de2fb60128d80e 403
+tests/test_native_mtp_thd.py
+  s_6e0d4639ffb2d8::t_8bc43803a49bd8 108,114
+  s_6e0d4639ffb2d8::t_6c86068d97b389 41-42,44-48,50-65
+  s_6e0d4639ffb2d8::t_3f55fa517c1a8d 93-94,99
+aspec/commands/convert_to_hf.py
+  s_6e0d4639ffb2d8::t_8bc43803a49bd8 232-233
+tests/test_native_mtp.py
+  s_6e0d4639ffb2d8::t_f7ad609672055d 105
+  s_6e0d4639ffb2d8::t_3f55fa517c1a8d 52-53,85-86,88,100-104,301-312,340-347,349-389
+  s_6e0d4639ffb2d8::t_318ed5bb0d9819 324-327
+  s_6e0d4639ffb2d8::t_de2fb60128d80e 323,328-329,331-339
+  s_6e0d4639ffb2d8::t_61cc42f6cc93c8 330
+  s_6e0d4639ffb2d8::t_f27145fa1e71d2 313-322
+aspec/planning.py
+  s_6e0d4639ffb2d8::t_8bc43803a49bd8 322-323,1616
+aspec/models/draft/mtp.py
+  s_6e0d4639ffb2d8::t_ecc4b3942b7d7d 286,290,294-298
+  s_6e0d4639ffb2d8::t_de2fb60128d80e 287-288,323-324
+  s_6e0d4639ffb2d8::t_8bc43803a49bd8 102,134-135,138-139,181,183-186,189,254,264-269,299,315-316
+aspec/config/qwen3_5_9b_mtp_3layer_draft_config.json
+  s_6e0d4639ffb2d8::t_8bc43803a49bd8 1-82
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "28d8849b78363106727e2c8fb7007bda7facb0cd",
+  "prompts": {},
+  "sessions": {
+    "s_6e0d4639ffb2d8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20786-d0b8-7033-9372-5d5551c967cb",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "zhouaihui <albert.zah@antgroup.com>"
+    }
+  }
+}
