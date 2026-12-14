@@ -1,0 +1,47 @@
+tools/performance/bench_dspine_loss.py
+  s_bb1ccb354a871d::t_3a3b702aaec5cd 139-141,191
+tests/test_dspine_tiled_l1_gpu.py
+  s_bb1ccb354a871d::t_8baba08f69b923 95,108
+  s_bb1ccb354a871d::t_4f4561a29fb1f7 122-152,154-163
+  s_bb1ccb354a871d::t_3a3b702aaec5cd 153
+aspec/models/dspine.py
+  s_bb1ccb354a871d::t_2eacc5e82cfc14 102
+  s_bb1ccb354a871d::t_8baba08f69b923 22,112,114,116-118,123
+  s_bb1ccb354a871d::t_4f4561a29fb1f7 105-107,110-111,113,115,119-122,124-130,294-296,300,305-307,328-334
+  s_bb1ccb354a871d::t_3a3b702aaec5cd 104,108-109
+  s_5aec9780ce1881::t_6e3fac4ee47d59 103
+docs/user-guide/dspine.md
+  s_bb1ccb354a871d::t_4f4561a29fb1f7 93-102
+aspec/models/ops/loss.py
+  s_bb1ccb354a871d::t_8baba08f69b923 29-30,35-46
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "332a33af3d97fd18ebdeccb78ba00b522873dcf8",
+  "prompts": {},
+  "sessions": {
+    "s_5aec9780ce1881": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2688d-91bf-7d80-86aa-603ab65b0a69",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhouaihui <albert.zah@antgroup.com>"
+    },
+    "s_bb1ccb354a871d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a273ef-c56c-7dc3-96b1-1836ce707729",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhouaihui <albert.zah@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2eacc5e82cfc14": 6,
+    "t_3a3b702aaec5cd": 6,
+    "t_4f4561a29fb1f7": 5,
+    "t_8baba08f69b923": 6
+  }
+}
