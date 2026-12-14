@@ -1,0 +1,26 @@
+aspec/models/dspark.py
+  s_b88e191f48e9d6::t_cdf9d739061a05 29-30,185,523,546
+tests/cpu/test_dspark_loss_recipes.py
+  s_b88e191f48e9d6::t_cdf9d739061a05 116,121-130,132-135,141,147-149
+docs/user-guide/training.md
+  s_b88e191f48e9d6::t_cdf9d739061a05 191-192,196,208-209
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0b6b284b35ffe1c8720c312a12d856c570e99ed4",
+  "prompts": {},
+  "sessions": {
+    "s_b88e191f48e9d6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2e0-748a-79c1-ab85-2a744af8e665",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhouaihui <albert.zah@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_cdf9d739061a05": 51
+  }
+}
