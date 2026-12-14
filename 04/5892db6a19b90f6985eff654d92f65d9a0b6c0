@@ -4,6 +4,7 @@ aspec/training/dspark_trainer.py
   s_7c51e42462d280::t_d59c36cf90e840 33,65-66,116
 tools/recipe_catalog.json
   s_7c51e42462d280::t_d59c36cf90e840 205,217-226
+  s_b88e191f48e9d6::t_9e15ac32f9be55 216
 aspec/models/dflash.py
   s_7c51e42462d280::t_d59c36cf90e840 485-486
 tests/test_dspark_speculators_cutedsl.py
@@ -35,6 +36,7 @@ aspec/models/ops/loss.py
 docs/user-guide/algorithms.md
   s_7c51e42462d280::t_bd036bc1e074a7 66-68
   s_7c51e42462d280::t_d59c36cf90e840 23-25
+  s_b88e191f48e9d6::t_9e15ac32f9be55 26-27
 docs/framework/REFERENCES.md
   s_7c51e42462d280::t_d59c36cf90e840 32-34
 aspec/config/draft_algorithm.py
@@ -51,6 +53,7 @@ tests/cpu/test_dspark_loss_recipes.py
   s_7c51e42462d280::t_d59c36cf90e840 1-188
 tests/cpu/test_release_recipes.py
   s_7c51e42462d280::t_d59c36cf90e840 33-34
+  s_b88e191f48e9d6::t_9e15ac32f9be55 88
 aspec/models/target/target_utils.py
   s_7c51e42462d280::t_d59c36cf90e840 33,89,328
 aspec/inference/engine/sgl_engine.py
@@ -73,6 +76,18 @@ licenses/QuACK-LICENSE
         "model": "gpt-6.1-sol"
       },
       "human_author": "zhouaihui <albert.zah@antgroup.com>"
+    },
+    "s_b88e191f48e9d6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2e0-748a-79c1-ab85-2a744af8e665",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhouaihui <albert.zah@antgroup.com>"
     }
+  },
+  "trace_turns": {
+    "t_6098c466bdb53b": 51,
+    "t_9e15ac32f9be55": 51
   }
 }
