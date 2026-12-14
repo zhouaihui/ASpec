@@ -1,0 +1,21 @@
+docs/user-guide/algorithms.md
+  s_b88e191f48e9d6::t_ebd61369effdd1 63
+licenses/FastChat-LICENSE
+  s_b88e191f48e9d6::t_13379d492c8158 1-201
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "84e7394e5b004c047c7408f5b6a4cc7a28aa40a1",
+  "prompts": {},
+  "sessions": {
+    "s_b88e191f48e9d6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2e0-748a-79c1-ab85-2a744af8e665",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "zhouaihui <albert.zah@antgroup.com>"
+    }
+  }
+}
