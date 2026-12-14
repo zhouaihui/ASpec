@@ -1,11 +1,11 @@
-docs/user-guide/training.md
-  s_b88e191f48e9d6::t_f48b8731574897 212
 docs/user-guide/algorithms.md
-  s_b88e191f48e9d6::t_f48b8731574897 60-61
+  s_b88e191f48e9d6::t_2b1bfaa5db6fa4 60-61
+docs/user-guide/training.md
+  s_b88e191f48e9d6::t_e6e1f065d06962 212
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.4",
+  "git_ai_version": "1.7.8",
   "base_commit_sha": "5f063d88a45deb489c4079ed0c0b5c9cf559e825",
   "prompts": {},
   "sessions": {
