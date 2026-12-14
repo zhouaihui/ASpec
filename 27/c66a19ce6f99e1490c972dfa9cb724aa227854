@@ -1,0 +1,25 @@
+docs/support.md
+  s_6e0d4639ffb2d8::t_fd543777e888b2 22
+docs/user-guide/algorithms.md
+  s_6e0d4639ffb2d8::t_fd543777e888b2 177-179,201-203
+  s_6e0d4639ffb2d8::t_c5b294290000f8 204
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "27c66a19ce6f99e1490c972dfa9cb724aa227854",
+  "prompts": {},
+  "sessions": {
+    "s_6e0d4639ffb2d8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20786-d0b8-7033-9372-5d5551c967cb",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhouaihui <albert.zah@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_fd543777e888b2": 12
+  }
+}
