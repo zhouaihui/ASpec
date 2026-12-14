@@ -1,0 +1,19 @@
+aspec/config/qwen3_6_35b_a3b_mtp_draft_config.json
+  s_6e0d4639ffb2d8::t_8bc43803a49bd8 1-5,6-7,9,11-15,17,18-49,58-64,66,69-71,80-86,88,96-97
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "04297132e28fe59abe424123e0c8fd1d49c3feda",
+  "prompts": {},
+  "sessions": {
+    "s_6e0d4639ffb2d8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20786-d0b8-7033-9372-5d5551c967cb",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "zhouaihui <albert.zah@antgroup.com>"
+    }
+  }
+}
