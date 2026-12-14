@@ -1,0 +1,17 @@
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "8524a3aa7058b48ddc868373df56736461c5acad",
+  "prompts": {},
+  "sessions": {
+    "s_6e0d4639ffb2d8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20786-d0b8-7033-9372-5d5551c967cb",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "zhouaihui <albert.zah@antgroup.com>"
+    }
+  }
+}
