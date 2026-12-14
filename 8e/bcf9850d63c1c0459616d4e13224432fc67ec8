@@ -1,0 +1,42 @@
+aspec/models/draft/step3p7_mtp.py
+  s_6e0d4639ffb2d8::t_508e8ef9a12b88 13,47-48,53-54,58-59,66,69-78,82,89-90
+  s_6e0d4639ffb2d8::t_f5c06fa0053cb6 49-50,93-114,119,131,137,159,161,224
+  s_6e0d4639ffb2d8::t_2c6390aff65892 1-12,14-46,51-52,55-57,60-65,67-68,79-81,83-88,91-92,115-118,120-130,132-136,138-158,160,162-223,225-232
+tests/cpu/test_step3p7_mtp.py
+  s_6e0d4639ffb2d8::t_296489cf493315 1-57,59-62,64-66,68-103,105-112,118-124,126-144
+  s_6e0d4639ffb2d8::t_508e8ef9a12b88 63,125,145-154
+  s_6e0d4639ffb2d8::t_f5c06fa0053cb6 58,67,104,117
+  s_6e0d4639ffb2d8::t_7aba7274bc195c 113-116
+docs/support.md
+  s_6e0d4639ffb2d8::t_14c99801d339f6 24
+docs/user-guide/algorithms.md
+  s_6e0d4639ffb2d8::t_14c99801d339f6 237-270
+tools/validation/step3p7_mtp_reference.py
+  s_6e0d4639ffb2d8::t_69fea0abc131c9 1-66,71-103,105,112-126
+  s_6e0d4639ffb2d8::t_508e8ef9a12b88 67-70,104,106-111
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8ebcf9850d63c1c0459616d4e13224432fc67ec8",
+  "prompts": {},
+  "sessions": {
+    "s_6e0d4639ffb2d8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20786-d0b8-7033-9372-5d5551c967cb",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhouaihui <albert.zah@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_14c99801d339f6": 15,
+    "t_296489cf493315": 15,
+    "t_2c6390aff65892": 15,
+    "t_508e8ef9a12b88": 15,
+    "t_69fea0abc131c9": 15,
+    "t_7aba7274bc195c": 16,
+    "t_f5c06fa0053cb6": 16
+  }
+}
