@@ -1,0 +1,28 @@
+aspec/models/dspine.py
+  s_bb1ccb354a871d::t_789c42ba474433 109,112-113,116-117,119-122
+tests/cpu/test_dspine.py
+  s_bb1ccb354a871d::t_789c42ba474433 174-205
+aspec/models/ops/loss.py
+  s_bb1ccb354a871d::t_789c42ba474433 36
+docs/user-guide/dspine.md
+  s_bb1ccb354a871d::t_789c42ba474433 99-101
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "f87d6264d5f30ed5a371c2d011e72c592a8a1874",
+  "prompts": {},
+  "sessions": {
+    "s_bb1ccb354a871d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a273ef-c56c-7dc3-96b1-1836ce707729",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhouaihui <albert.zah@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_789c42ba474433": 14
+  }
+}
