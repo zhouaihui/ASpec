@@ -1,0 +1,26 @@
+aspec/models/dspine.py
+  s_bb1ccb354a871d::t_acca4dae54a29b 191-192,194-199,203-204
+docs/user-guide/dspine.md
+  s_bb1ccb354a871d::t_acca4dae54a29b 53-55
+tests/cpu/test_dspine.py
+  s_bb1ccb354a871d::t_acca4dae54a29b 533,549-555,721-722
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "1ac85d60e86957f0e5df03e3a38a207db472747a",
+  "prompts": {},
+  "sessions": {
+    "s_bb1ccb354a871d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a273ef-c56c-7dc3-96b1-1836ce707729",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhouaihui <albert.zah@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_acca4dae54a29b": 14
+  }
+}
