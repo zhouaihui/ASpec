@@ -1,0 +1,28 @@
+aspec/training/dspine_trainer.py
+  s_bb1ccb354a871d::t_2c0b65794b8278 118-119
+tests/cpu/test_dspine_integration.py
+  s_bb1ccb354a871d::t_2c0b65794b8278 225-226,232-235,239,246-248
+aspec/training/dflash_trainer.py
+  s_bb1ccb354a871d::t_2c0b65794b8278 428,437,485,499
+docs/user-guide/dspine.md
+  s_bb1ccb354a871d::t_2c0b65794b8278 151-154
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "2cd750fb9388f94c8702404d5591c8f32e6bb8ef",
+  "prompts": {},
+  "sessions": {
+    "s_bb1ccb354a871d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a273ef-c56c-7dc3-96b1-1836ce707729",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhouaihui <albert.zah@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2c0b65794b8278": 14
+  }
+}
