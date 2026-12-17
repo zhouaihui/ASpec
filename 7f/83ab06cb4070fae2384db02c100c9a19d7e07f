@@ -1,0 +1,22 @@
+docs/benchmarks/results.md
+  s_322840c404041c::t_7c2d527be4abf1 3,118,189-193
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "7f83ab06cb4070fae2384db02c100c9a19d7e07f",
+  "prompts": {},
+  "sessions": {
+    "s_322840c404041c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2839a-3013-7ec1-a296-6e3b9e1c5891",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhouaihui <albert.zah@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_7c2d527be4abf1": 1
+  }
+}
